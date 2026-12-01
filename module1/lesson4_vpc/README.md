@@ -19,9 +19,9 @@ Evidence
 | Network architecture | [network_architecture_StevenRoscoe.txt](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/network_architecture_StevenRoscoe.txt) | Yes |
 | Class EC2 lab in my VPC: port 80, one per public subnet | [public_subnet_a.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/public_subnet_a.jpg), [public_subnet_b.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/public_subnet_b.jpg), [public_subnet_c.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/public_subnet_c.jpg) | Yes |
 | EC2 instance table (Section 5.4) | Above | Yes |
-| Notes: how I put each EC2 in a different subnet | [lesson4_notes.md](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/lesson4_notes.md) | Yes / No |
+| Notes: how I put each EC2 in a different subnet | [lesson4_notes.md](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/lesson4_notes.md) | Yes |
 | Cisco Binary Game | [binary_game_high_score.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/binary_game_high_score.jpg) | Yes |
-| Subnetting practice (20 questions) | `subnetting_practice_YourNameHere.txt` | Yes / No |
+| Subnetting practice (20 questions) | [subnetting_practice_StevenRoscoe.txt](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/subnetting_practice_Steven%20Roscoe.txt) | No |
 
 - **My binary game high score: 11125**
 - **Subnetting practice: how many I got right on the first try (out of 20), and the one that took me longest:**
