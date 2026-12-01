@@ -24,4 +24,8 @@ us-east-1c - 10.197.23.0/24
 
 Why I designed it this way:
 
-I designed my network architecture this way starting with the main network having a CIDR ending in /16 because in a business, you want enough IP address space for scalability. The /24 CIDR offers 256 IP addresses a piece, more than enough for any devices or machines I plan to deploy (just a few EC2s) in this VPC. The tens digit in the third octet tells you the tier. Zero is public, one is private tier 1, and two is private tier 2. The ones digit tells you the AZ. One is a, 2 is b, 3 is c. For example, 10.197.3.46 would be located in the public tier with availability zone us-east-1c. In terms of AWS usable addresses, AWS reserves the .0, .1, .2, .3, and .255 IP addresses per subnet, totaling 45 here. This means there are 251 IP addresses per subnet left that would be assigned to other devices on my network if I decided to add them.
+I designed my network architecture this way starting with the main network having a CIDR ending in /16 because in a business, you want enough IP address space for scalability. 
+The /24 CIDR offers 256 IP addresses a piece, more than enough for any devices or machines I plan to deploy (just a few EC2s) in this VPC. 
+The tens digit in the third octet tells you the tier. Zero is public, one is private tier 1, and two is private tier 2. The ones digit tells you the AZ. One is a, 2 is b, 3 is c. 
+For example, 10.197.3.46 would be located in the public tier with availability zone us-east-1c. In terms of AWS usable addresses, AWS reserves the .0, .1, .2, .3, and .255 IP addresses per subnet, totaling 45 here. 
+This means there are 251 IP addresses per subnet left that would be assigned to other devices on my network if I decided to add them.
