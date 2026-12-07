@@ -1,6 +1,6 @@
 EC2 Instance List
 -
-| Instance | Date (local) | Time zone | AZ | Public subnet (from my design) | Private IPv4 | VPC ID | Instance ID | Public IPv4 DNS | Screenshot | Terminated? |
+| Instance | Date (local) | Time zone | AZ | Public subnet (from my design) | Public Host IP | VPC ID | Instance ID | Public IPv4 DNS | Screenshot | Terminated? |
 |----------|--------------|-----------|----|--------------------------------|--------------|--------|-------------|-----------------|------------|-------------|
 | A | 2026-11-29 | America/Chicago | us-east-1a | 10.197.1.0/24 | 10.197.1.217 | vpc-0448fe702ef939b69 | i-0b141dcdc72f91632 | ec2-184-195-132-190.compute-1.amazonaws.com | [public_subnet_a.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/public_subnet_a.jpg) | Yes |
 | B | 2026-11-29 | America/Chicago | us-east-1b | 10.197.2.0/24 | 10.197.2.24 | vpc-0448fe702ef939b69 | i-0cf0459061f4b8c32 | ec2-44-204-160-36.compute-1.amazonaws.com | [public_subnet_b.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/public_subnet_b.jpg) | Yes |
