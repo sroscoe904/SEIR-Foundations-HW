@@ -26,20 +26,20 @@
 | 05 | 2026-12-19 | aws_vpc.run05 | run05 | 10.201.0.0/16 | tfplan-1797724740.txt | 18 to add | Yes - 18 destroyed | `runs/run05/run05_resource_map.jpg` |
 | 06 | 2026-12-19 | aws_vpc.run06 | run06 | 10.202.0.0/16 | tfplan-1797725284.txt | 18 to add | Yes - 18 destroyed | `runs/run06/run06_resource_map.jpg` |
 | 07 | 2026-12-19 | aws_vpc.run07 | run07 | 10.203.0.0/16 | tfplan-1797725814.txt | 18 to add | Yes - 18 destroyed | `runs/run07/run07_resource_map.jpg` |
-| 08 |  |  |  |  |  |  |  | `runs/run08/run08_resource_map.jpg` |
-| 09 |  |  |  |  |  |  |  | `runs/run09/run09_resource_map.jpg` |
-| 10 |  |  |  |  |  |  |  | `runs/run10/run10_resource_map.jpg` |
-| 11 |  |  |  |  |  |  |  | `runs/run11/run11_resource_map.jpg` |
-| 12 |  |  |  |  |  |  |  | `runs/run12/run12_resource_map.jpg` |
-| 13 |  |  |  |  |  |  |  | `runs/run13/run13_resource_map.jpg` |
-| 14 |  |  |  |  |  |  |  | `runs/run14/run14_resource_map.jpg` |
-| 15 |  |  |  |  |  |  |  | `runs/run15/run15_resource_map.jpg` |
-| 16 |  |  |  |  |  |  |  | `runs/run16/run16_resource_map.jpg` |
-| 17 |  |  |  |  |  |  |  | `runs/run17/run17_resource_map.jpg` |
-| 18 |  |  |  |  |  |  |  | `runs/run18/run18_resource_map.jpg` |
-| 19 |  |  |  |  |  |  |  | `runs/run19/run19_resource_map.jpg` |
-| 20 |  |  |  |  |  |  |  | `runs/run20/run20_resource_map.jpg` |
-| 21 |  |  |  |  |  |  |  | `runs/run21/run21_resource_map.jpg` |
+| 08 | 2026-12-20 | aws_vpc.run08 | run08 | 10.204.0.0/16 | tfplan-1797783544.txt | 18 to add | Yes - 18 destroyed | `runs/run08/run08_resource_map.jpg` |
+| 09 | 2026-12-20 | aws_vpc.run09 | run09 | 10.205.0.0/16 | tfplan-1797784092.txt | 18 to add | Yes - 18 destroyed | `runs/run09/run09_resource_map.jpg` |
+| 10 | 2026-12-20 | aws_vpc.run10 | run10 | 10.206.0.0/16 | tfplan-1797784539.txt | 18 to add | Yes - 18 destroyed | `runs/run10/run10_resource_map.jpg` |
+| 11 | 2026-12-20 | aws_vpc.run11 | run11 | 10.207.0.0/16 | tfplan-1797785010.txt | 18 to add | Yes - 18 destroyed | `runs/run11/run11_resource_map.jpg` |
+| 12 | 2026-12-20 | aws_vpc.run12 | run12 | 10.208.0.0/16 | tfplan-1797785518.txt | 18 to add | Yes - 18 destroyed | `runs/run12/run12_resource_map.jpg` |
+| 13 | 2026-12-20 | aws_vpc.run13 | run13 | 10.209.0.0/16 | tfplan-1797785878.txt | 18 to add | Yes - 18 destroyed | `runs/run13/run13_resource_map.jpg` |
+| 14 | 2026-12-20 | aws_vpc.run14 | run14 | 10.210.0.0/16 | tfplan-1797786442.txt | 18 to add | Yes - 18 destroyed | `runs/run14/run14_resource_map.jpg` |
+| 15 | 2026-12-21 | aws_vpc.run15 | run15 | 10.211.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run15/run15_resource_map.jpg` |
+| 16 | 2026-12-21 | aws_vpc.run16 | run16 | 10.212.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run16/run16_resource_map.jpg` |
+| 17 | 2026-12-21 | aws_vpc.run17 | run17 | 10.213.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run17/run17_resource_map.jpg` |
+| 18 | 2026-12-21 | aws_vpc.run18 | run18 | 10.214.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run18/run18_resource_map.jpg` |
+| 19 | 2026-12-21 | aws_vpc.run19 | run19 | 10.215.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run19/run19_resource_map.jpg` |
+| 20 | 2026-12-21 | aws_vpc.run20 | run20 | 10.216.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run20/run20_resource_map.jpg` |
+| 21 | 2026-12-21 | aws_vpc.run21 | run21 | 10.217.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run21/run21_resource_map.jpg` |
 
 
 
