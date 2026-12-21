@@ -1,4 +1,4 @@
-# Lesson 4 Notes
+# Lesson 4 VPC Notes
 
 How I put each EC2 in a different public subnet:
 -
@@ -21,15 +21,33 @@ Break it on purpose: change one subnet so it overlaps another. Paste the exact O
 -
 | Key | Type | Summary | Story points |
 |-----|------|---------|--------------|
-| NET-1 | Epic | Build us-east-1 VPC (10.20.0.0/16) | — |
-| NET-2 | Story | As the public tier, I need 3 public subnets in 3 AZs so the load balancer can reach the internet | 3 |
-| NET-5 | Task | [Public] Subnet balerica-public-a — 10.20.1.0/24 — us-east-1a | 1 |
-| | | | |
+| SBS-1 | Epic | Create Network VPC- balerica-vpc (10.197.0.0/16) | 28 |
+| SBS-2 | Story | [public] Create public tier | 5 |
+| SBS-3 | Story | [public] Create private tier 1 | 4 |
+| SBS-4 | Story | [public] Create private tier 1 | 4 |
+| SBS-18 | Task | [public] Create public route table-rt | 1 |
+| SBS-5 | Task | [public] Create subnet in us-east-1a | 1 |
+| SBS-6 | Task | [public] Create subnet in us-east-1b | 1 |
+| SBS-7 | Task | [public] Create subnet in us-east-1c | 1 |
+| SBS-8 | Task | [shared] Create IGW and attach to VPC | 1 |
+| SBS-19 | Task | [private1] Create private route table-rt | 1 |
+| SBS-9 | Task | [private1] Create subnet in us-east-1a | 1 |
+| SBS-10 | Task | [private1] Create subnet in us-east-1b | 1 |
+| SBS-11 | Task | [private1] Create subnet in us-east-1c | 1 |
+| SBS-20 | Task | [private2] Create private route table-rt | 1 |
+| SBS-15 | Task | [private2] Create subnet in us-east-1a | 1 |
+| SBS-16 | Task | [private2] Create subnet in us-east-1b | 1 |
+| SBS-17 | Task | [private2] Create subnet in us-east-1c | 1 |
+| SBS-21 | Task | CR: Build us-east-1 VPC 10.197.0.0./16 | 2 |
+| SBS-22 | Task | [shared] Create VPC - balerica-vpc - 10.197.0.0/16 | 28 |
+| SBS-23 | Task |  |  |
 
 7.3
 -
-- Your **CR key** and your **reviewer's name**.
-- The reviewer's question, and how you answered it (2–3 sentences).
+- **CR key =** SBS-21
+- **Reviewer's name =** Rosmound Bailey
+- **Reviewer's question =** In the Implementation Plan, step 3 specifies configuring 0.0.0.0/0 to route through the IGW for the public route table, while steps 4 and 5 only say to create the private tier 1 and tier 2 route tables without listing any routes. Since there are no NAT gateways in this change, are the private route tables intentionally left with only the default local VPC route, 10.197.0.0/16, for now?
+- **How I answered =** Yes, the private tier 1 and tier 2 route tables are intentionally configured with only the default local VPC route 10.197.0.0/16. Since NAT gateways are outside the scope of this change, neither private tier will have direct internet connectivity.
 - The CR **you** reviewed (classmate's name and CR key), and the question you asked.
 
 7.4
