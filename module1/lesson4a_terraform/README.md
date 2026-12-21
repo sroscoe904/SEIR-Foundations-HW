@@ -2,7 +2,7 @@
 -
 | Date (local) | Time zone | Region | VPC ID | CIDR | Terraform version | AWS provider version | `apply` result | Screenshots |
 |--------------|-----------|--------|--------|------|-------------------|----------------------|----------------|-------------|
-| 2026-12-12 | America/Chicago | eu-west-1 | vpc-037731c1150cfdaee | 10.32.0.0/16 | 1.17.3 | 3.76.1 | Apply complete! Resources: 1 added | `screenshots/tf_apply.jpg`, `screenshots/tf_vpc_console.jpg` |
+| 2026-12-12 | America/Chicago | eu-west-1 | vpc-037731c1150cfdaee | 10.32.0.0/16 | 1.17.3 | 3.76.1 | Apply complete! Resources: 1 added | [screenshots/tf_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_apply.jpg), [screenshots/tf_vpc_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg) |
 
 
 
@@ -10,7 +10,7 @@
 -
 | Date (local) | Time zone | Bucket name (account number blurred) | State key | VPC ID | NAT gateway ID | Resources added (8.4) | Resources destroyed (8.5) | Screenshots |
 |--------------|-----------|--------------------------------------|-----------|--------|----------------|-----------------------|---------------------------|-------------|
-| 2026-12-12 | America/Chicago | seir-tfstate-XXXXXXXXXXXX-tfroscoe0713 | class5/terraform.tfstate | vpc-037731c1150cfdaee | nat-08df85e3e686d67be | 17 | 18 | `tf_bootstrap.jpg`, `tf_migrate.jpg`, `tf_network_apply.jpg`, `tf_network_console.jpg`, `tf_destroy.jpg` |
+| 2026-12-12 | America/Chicago | seir-tfstate-XXXXXXXXXXXX-tfroscoe0713 | class5/terraform.tfstate | vpc-037731c1150cfdaee | nat-08df85e3e686d67be | 17 | 18 | [tf_bootstrap.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg), [tf_migrate.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_migrate.jpg), [tf_network_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_apply.jpg), [tf_network_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_console.jpg), [tf_destroy.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_destroy.jpg) |
 
 
 
@@ -47,28 +47,28 @@ Master Evidence Table
 -
 | Item | File | Done? |
 |------|------|-------|
-| Maarek SAA — Section 12 (Amazon S3 Introduction) quiz completed | [screenshots/Maarek_Section12_quiz.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Maarek_Section12_quiz.jpg) |  |
-| Maarek SAA — Section 13 (Advanced Amazon S3) quiz completed | [screenshots/Maarek_Section13_quiz.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Maarek_Section13_quiz.jpg) |  |
-| Udemy — Terraform certification course, Sections 3–4 | [screenshots/Udemy_TFCert_Sections3-4.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Udemy_TFCert_Sections3-4.jpg) |  |
-| Udemy — AWS Terraform course, Section 2 (videos 10–16) and Section 3 | [screenshots/Udemy_AWSTF_Sections2-3.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Udemy_AWSTF_Sections2-3.jpg) |  |
-| Week 7 — everything, including BAM_7.1–7.7 | `../lesson4_vpc/` (every file in Section 3) |  |
-| Terraform prerequisite check — every check passing | [screenshots/tf_prereq_check.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_prereq_check.jpg) |  |
-| Terraform build — apply, state list, state show | [screenshots/tf_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_apply.jpg) |  |
-| VPC `app1` in the console, `eu-west-1` | [screenshots/tf_vpc_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg) |  |
-| Terraform build evidence table (Section 7.4) | in this README |  |
-| Notes: What Terraform did | `lesson4a_notes.md` |  |
-| Class 5 lab — S3 bucket bootstrapped | [screenshots/tf_bootstrap.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_bootstrap.jpg) |  |
-| Class 5 lab — state migrated to S3, exit code 0 | [screenshots/tf_migrate.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_migrate.jpg) |  |
-| Class 5 lab — files 2–5 applied, 18 resources | [screenshots/tf_network_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_apply.jpg), [screenshots/tf_network_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_console.jpg) |  |
-| Class 5 lab — network destroyed with a reviewed plan | [screenshots/tf_destroy.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_destroy.jpg) |  |
-| Class 5 lab evidence table (Section 8.6) | in this README |  |
-| Notes: Remote state and the network | `lesson4a_notes.md` |  |
-| 21 deployments — resource map + plan text for each run | [runs/run01/` … `runs/run21/](https://github.com/sroscoe904/SEIR-Foundations-HW/tree/main/module1/lesson4a_terraform/runs) |  |
-| 21 deployments evidence table (Section 10.5) | in this README |  |
-| Notes: 21 runs | `lesson4a_notes.md` |  |
-| Terraform interview quiz (12 questions, collaborative — names and sources on every answer) | `terraform_interview_YourNameHere.txt` |  |
-| **BAM_8.1** — my own VPC built, checked, and destroyed | [screenshots/BAM_8.1.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/BAM_8.1.jpg) |  |
-| Notes: My own VPC (BAM_8.1) | `lesson4a_notes.md` |  |
+| Maarek SAA — Section 12 (Amazon S3 Introduction) quiz completed | [screenshots/Maarek_Section12_quiz.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Maarek_Section12_quiz.jpg) | Yes |
+| Maarek SAA — Section 13 (Advanced Amazon S3) quiz completed | [screenshots/Maarek_Section13_quiz.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Maarek_Section13_quiz.jpg) | Yes |
+| Udemy — Terraform certification course, Sections 3–4 | [screenshots/Udemy_TFCert_Sections3-4.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Udemy_TFCert_Sections3-4.jpg) | Yes |
+| Udemy — AWS Terraform course, Section 2 (videos 10–16) and Section 3 | [screenshots/Udemy_AWSTF_Sections2-3.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Udemy_AWSTF_Sections2-3.jpg) | Yes |
+| Week 7 — everything, including BAM_7.1–7.7 | `../lesson4_vpc/` (every file in Section 3) | No |
+| Terraform prerequisite check — every check passing | [screenshots/tf_prereq_check.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_prereq_check.jpg) | Yes |
+| Terraform build — apply, state list, state show | [screenshots/tf_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_apply.jpg) | Yes |
+| VPC `app1` in the console, `eu-west-1` | [screenshots/tf_vpc_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg) | Yes |
+| Terraform build evidence table (Section 7.4) | in this README | Yes |
+| Notes: What Terraform did | `lesson4a_notes.md` | No |
+| Class 5 lab — S3 bucket bootstrapped | [screenshots/tf_bootstrap.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_bootstrap.jpg) | Yes |
+| Class 5 lab — state migrated to S3, exit code 0 | [screenshots/tf_migrate.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_migrate.jpg) | Yes |
+| Class 5 lab — files 2–5 applied, 18 resources | [screenshots/tf_network_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_apply.jpg), [screenshots/tf_network_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_console.jpg) | Yes |
+| Class 5 lab — network destroyed with a reviewed plan | [screenshots/tf_destroy.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_destroy.jpg) | Yes |
+| Class 5 lab evidence table (Section 8.6) | in this README | Yes |
+| Notes: Remote state and the network | `lesson4a_notes.md` | No |
+| 21 deployments — resource map + plan text for each run | [runs/run01/` … `runs/run21/](https://github.com/sroscoe904/SEIR-Foundations-HW/tree/main/module1/lesson4a_terraform/runs) | No |
+| 21 deployments evidence table (Section 10.5) | in this README | No |
+| Notes: 21 runs | `lesson4a_notes.md` | No |
+| Terraform interview quiz (12 questions, collaborative — names and sources on every answer) | `terraform_interview_YourNameHere.txt` | No |
+| **BAM_8.1** — my own VPC built, checked, and destroyed | [screenshots/BAM_8.1.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/BAM_8.1.jpg) | Yes |
+| Notes: My own VPC (BAM_8.1) | `lesson4a_notes.md` | No |
 
 
 Additional Questions
