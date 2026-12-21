@@ -1,4 +1,4 @@
-7.4 Class VPC
+7.4 - Class VPC
 -
 | Date (local) | Time zone | Region | VPC ID | CIDR | Terraform version | AWS provider version | `apply` result | Screenshots |
 |--------------|-----------|--------|--------|------|-------------------|----------------------|----------------|-------------|
@@ -6,7 +6,7 @@
 
 
 
-8.6 Class 5 Lab
+8.6 - Class 5 Lab
 -
 | Date (local) | Time zone | Bucket name (account number blurred) | State key | VPC ID | NAT gateway ID | Resources added (8.4) | Resources destroyed (8.5) | Screenshots |
 |--------------|-----------|--------------------------------------|-----------|--------|----------------|-----------------------|---------------------------|-------------|
@@ -15,7 +15,7 @@
 
 
 
-10.5 21 runs:
+10.5 - 21 runs:
 -
 | Run | Date (local) | Terraform resource | `Name` tag | VPC CIDR | Plan file | Plan says | Destroyed? | Screenshot |
 |-----|--------------|--------------------|------------|----------|-----------|-----------|------------|------------|
