@@ -23,7 +23,10 @@ Evidence
 | Cisco Binary Game | [binary_game_high_score.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/binary_game_high_score.jpg) | Yes |
 | Subnetting practice (20 questions) | [subnetting_practice_StevenRoscoe.txt](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/subnetting_practice_Steven%20Roscoe.txt) | No |
 
-- **My binary game high score: 11125**
-- **Subnetting practice: how many I got right on the first try (out of 20), and the one that took me longest:**
-- **My VPC CIDR and region: 10.197.0.0/16 in us-east-1**  
-- **The hardest part of the design, in 2–3 sentences:**
+- **My binary game high score:** 11125
+
+- **Subnetting practice: how many I got right on the first try (out of 20), and the one that took me longest:** I got '' questions right on the first try. Number 20 took me the longest since I have issues calculating with the second octet.
+
+- **My VPC CIDR and region:** 10.197.0.0/16 in us-east-1
+
+- **The hardest part of the design, in 2–3 sentences:** The hardest part of the design for me was making sure I had all CIDRs in the correct AZs. Any wrong placement of the subnet in a different AZ or incorrect octet could've thrown off the project, resulting in a rollback.
