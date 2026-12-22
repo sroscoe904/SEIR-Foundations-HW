@@ -14,8 +14,21 @@ After the creation was complete and EC2s were deployed, I waited for about a min
 
 7.1
 -
-Before you run it, work out the mask and AWS usable addresses for two of your subnets by hand. Did the script agree? If not, which one was wrong — you or the script — and why?
-Break it on purpose: change one subnet so it overlaps another. Paste the exact OVERLAPS line it printed. Then put it back.
+10.197.1.0/24  
+
+/24 = 11111111.11111111.11111111.00000000  
+
+255.255.255.0  
+
+AWS Usable Addresses = 251  
+
+10.197.22.0/24  
+
+/24 = 11111111.11111111.11111111.00000000  
+
+255.255.255.0  
+
+AWS Usable Addresses = 251
 
 7.2
 -
@@ -40,7 +53,7 @@ Break it on purpose: change one subnet so it overlaps another. Paste the exact O
 | SBS-17 | Task | [private2] Create subnet in us-east-1c | 1 |
 | SBS-21 | Task | CR: Build us-east-1 VPC 10.197.0.0./16 | 2 |
 | SBS-22 | Task | [shared] Create VPC - balerica-vpc - 10.197.0.0/16 | 2 |
-| SBS-23 | Task |  |  |
+| SBS-23 | Task | Teardown: no lab VPCs left in my AWS account | 2 |
 
 7.3
 -
@@ -48,15 +61,19 @@ Break it on purpose: change one subnet so it overlaps another. Paste the exact O
 - **Reviewer's name =** Rosmound Bailey
 - **Reviewer's question =** In the Implementation Plan, step 3 specifies configuring 0.0.0.0/0 to route through the IGW for the public route table, while steps 4 and 5 only say to create the private tier 1 and tier 2 route tables without listing any routes. Since there are no NAT gateways in this change, are the private route tables intentionally left with only the default local VPC route, 10.197.0.0/16, for now?
 - **How I answered =** Yes, the private tier 1 and tier 2 route tables are intentionally configured with only the default local VPC route 10.197.0.0/16. Since NAT gateways are outside the scope of this change, neither private tier will have direct internet connectivity.
-- The CR **you** reviewed (classmate's name and CR key), and the question you asked.
+- **Name of classmate =** Rosmound Bailey
+- **CR key =** SBR-29
+- **Question I asked =** What is your rollback plan if the deployment fails?
+- **What he answered =** Rollback plan was added.
 
 7.4
 -
-- Anything in your plan that turned out to be **wrong or missing** when you actually built it. (If nothing: say what you double-checked.)
-- Your VPC ID.
-- How you deleted it, and in what order. If AWS refused to delete something, what did it say, and what did you delete first?
+- **What went wrong -** I made the mistake of creating an extra private route table for the second tier of private subnets instead of just one for all the private subnets.
+- **What I built -** I built everything correctly except for the extra private route table.
+- **Your VPC ID -** vpc-045e1cba0c728fc1d
+- **How I deleted everything -** Detached and deleted the internet gateway first, then deleted all nine subnets. Once I deleted the VPC, all other associations and route tables were removed all together.
 
-7.6
+7.6 - Could not finish
 -
 - Open one subnet task the script created. If you did BAM_7.2, compare it to the one you typed. Which is more accurate, and why?
 - The script doesn't know your **AZs** or **story points**. Where in the code would you add AZs? (Name the function.)
@@ -64,20 +81,16 @@ Break it on purpose: change one subnet so it overlaps another. Paste the exact O
 
 7.7
 -
-In `lesson4_notes.md`, write which row of the Step 0 table you are (Git Bash, macOS, Ubuntu, CloudShell…), and any problem you hit (old Mac Bash, CRLF line endings, `aws` not found) and how you fixed it.
+I use Git Bash, and there were no issues since all commands ran first try.
 
 ### Extra credit evidence table
 
 | Item | Requirement | Screenshot | Done? |
 |------|-------------|------------|-------|
-| BAM_7.1 | `check_my_vpc.py` prints `PLAN OK` for your plan; overlap test in notes | `screenshots/BAM_7.1.jpg` | Yes / No |
-| BAM_7.2 | Jira backlog: 1 epic, 1 story per tier, 1 task per resource, all with story points | `screenshots/BAM_7.2a.jpg`, `screenshots/BAM_7.2b.jpg` | Yes / No |
-| BAM_7.3 | Change request with seven headings, reviewed and approved by a classmate | `screenshots/BAM_7.3a.jpg`, `screenshots/BAM_7.3b.jpg` | Yes / No |
-| BAM_7.4 | Private tiers added to your Section 5 VPC; Resource map shows all 9 subnets; deleted afterwards | `screenshots/BAM_7.4.jpg` | Yes / No |
-| BAM_7.5 | Teardown ticket due 12/1, account checked, ticket Done | `screenshots/BAM_7.5.jpg` | Yes / No |
-| BAM_7.6 | `vpc_to_jira.py` creates your epic + tasks in `SEIR-NetCode_YourNameHere`, run once | `screenshots/BAM_7.6.jpg` | Yes / No |
-| BAM_7.7 | `readme.md` Steps 0–3: tools checked, `bash -n` passes | `screenshots/BAM_7.7.jpg` | Yes / No |
-
-
-
-
+| BAM_7.1 | `check_my_vpc.py` prints `PLAN OK` for your plan; overlap test in notes | [screenshots/BAM_7.1.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/BAM_7.1.jpg) | Yes |
+| BAM_7.2 | Jira backlog: 1 epic, 1 story per tier, 1 task per resource, all with story points | [screenshots/BAM_7.2a.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/BAM_7.2a.jpg), [screenshots/BAM_7.2b.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/BAM_7.2b.jpg) | Yes |
+| BAM_7.3 | Change request with seven headings, reviewed and approved by a classmate | [screenshots/BAM_7.3a.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/BAM_7.3a.jpg), [screenshots/BAM_7.3b.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/BAM_7.3b.jpg) | Yes |
+| BAM_7.4 | Private tiers added to your Section 5 VPC; Resource map shows all 9 subnets; deleted afterwards | [screenshots/BAM_7.4.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/BAM_7.4.jpg) | Yes |
+| BAM_7.5 | Teardown ticket due 12/1, account checked, ticket Done | [screenshots/BAM_7.5.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/BAM_7.5.jpg) | Yes |
+| BAM_7.6 | `vpc_to_jira.py` creates your epic + tasks in `SEIR-NetCode_YourNameHere`, run once | `screenshots/BAM_7.6.jpg` | No |
+| BAM_7.7 | `readme.md` Steps 0–3: tools checked, `bash -n` passes | [screenshots/BAM_7.7.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/BAM_7.7.jpg) | Yes |
