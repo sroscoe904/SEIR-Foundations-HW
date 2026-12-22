@@ -73,7 +73,7 @@ AWS Usable Addresses = 251
 - **Your VPC ID -** vpc-045e1cba0c728fc1d
 - **How I deleted everything -** Detached and deleted the internet gateway first, then deleted all nine subnets. Once I deleted the VPC, all other associations and route tables were removed all together.
 
-7.6 - Could not finish
+7.6 - In Progress
 -
 - Open one subnet task the script created. If you did BAM_7.2, compare it to the one you typed. Which is more accurate, and why?
 - The script doesn't know your **AZs** or **story points**. Where in the code would you add AZs? (Name the function.)
