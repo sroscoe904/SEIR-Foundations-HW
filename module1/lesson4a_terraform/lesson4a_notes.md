@@ -1,18 +1,12 @@
-Terraform HW notes
+# Lesson 4a Notes  
 
-7.4 Class VPC
+7.5
+-
+What Terraform did:  
 
-| Date (local) | Time zone | Region | VPC ID | CIDR | Terraform version | AWS provider version | `apply` result | Screenshots |
-|--------------|-----------|--------|--------|------|-------------------|----------------------|----------------|-------------|
-| 2026-12-12 | America/Chicago | eu-west-1 | vpc-037731c1150cfdaee | 10.32.0.0/16 | 1.17.3 | 3.76.1 | Apply complete! Resources: 1 added | `screenshots/tf_apply.jpg`, `screenshots/tf_vpc_console.jpg` |
+Starting the lab, I had to create a Terraform provider file called 0-Auth.tf. This file holds the name of the provider and version I'd be using, along with the version of Terraform I'd be running. Typing in and running "terraform init" allowed the directory I was working in to initialize, downloading and installing the correct provider plugins needed for the Terraform core to communicate with the AWS platform APIs. Running "terraform plan" showed the dry run of the architecture that would be built once you ran "terraform apply". "aws_vpc.app1" is the nomenclature Terraform uses to describe the identity of the VPC being created. "aws_vpc" is the resource type being created, while "app1" is the name being given to said resource type in the configuration. The state of the configuration currently lives in a file called the Terraform state file. You can think of this file as the brain of Terraform for your current configuration. If it's deleted, Terraform now has no recollection of what was created in the AWS console. At that point, your state configuration is corrupted and you'll have to restore from a previous point if possible. There were a few things that went wrong in the build. They're explained below:  
 
-
-
-8.6 Class 5 Lab
-
-| Date (local) | Time zone | Bucket name (account number blurred) | State key | VPC ID | NAT gateway ID | Resources added (8.4) | Resources destroyed (8.5) | Screenshots |
-|--------------|-----------|--------------------------------------|-----------|--------|----------------|-----------------------|---------------------------|-------------|
-| 2026-12-12 | America/Chicago | seir-tfstate-XXXXXXXXXXXX-tfroscoe0713 | class5/terraform.tfstate | vpc-037731c1150cfdaee | nat-08df85e3e686d67be | 17 | 18 | `tf_bootstrap.jpg`, `tf_migrate.jpg`, `tf_network_apply.jpg`, `tf_network_console.jpg`, `tf_destroy.jpg` |
+Mistakes I made:  
 
 
 
@@ -44,33 +38,3 @@ My own VPC (BAM_8.1):
 the VPC's ID and CIDR,  (10.197.0.0/16, vpc-08ee8410922263b71)
 where Terraform shows the Owner tag coming from default_tags,      (terraform state show aws_vpc.mine, owner shows in tags_all, variables file calls the variable to the tag in other file)
 2 to 3 sentences on why a separate folder keeps the class VPC safe.
-
-
-
-
-
-21 runs:
-
-| Run | Date (local) | Terraform resource | `Name` tag | VPC CIDR | Plan file | Plan says | Destroyed? | Screenshot |
-|-----|--------------|--------------------|------------|----------|-----------|-----------|------------|------------|
-| 01 | 2026-12-19 | aws_vpc.run01 | run01 | 10.197.0.0/16 | tfplan-1797719098.txt | 18 to add | Yes - 18 destroyed | `runs/run01/run01_resource_map.jpg` |
-| 02 | 2026-12-19 | aws_vpc.run02 | run02 | 10.198.0.0/16 | tfplan-1797722457.txt | 18 to add | Yes - 18 destroyed | `runs/run02/run02_resource_map.jpg` |
-| 03 | 2026-12-19 | aws_vpc.run03 | run03 | 10.199.0.0/16 | tfplan-1797723289.txt | 18 to add | Yes - 18 destroyed | `runs/run03/run03_resource_map.jpg` |
-| 04 | 2026-12-19 | aws_vpc.run04 | run04 | 10.200.0.0/16 | tfplan-1797724041.txt | 18 to add | Yes - 18 destroyed | `runs/run04/run04_resource_map.jpg` |
-| 05 | 2026-12-19 | aws_vpc.run05 | run05 | 10.201.0.0/16 | tfplan-1797724740.txt | 18 to add | Yes - 18 destroyed | `runs/run05/run05_resource_map.jpg` |
-| 06 | 2026-12-19 | aws_vpc.run06 | run06 | 10.202.0.0/16 | tfplan-1797725284.txt | 18 to add | Yes - 18 destroyed | `runs/run06/run06_resource_map.jpg` |
-| 07 | 2026-12-19 | aws_vpc.run07 | run07 | 10.203.0.0/16 | tfplan-1797725814.txt | 18 to add | Yes - 18 destroyed | `runs/run07/run07_resource_map.jpg` |
-| 08 |  |  |  |  |  |  |  | `runs/run08/run08_resource_map.jpg` |
-| 09 |  |  |  |  |  |  |  | `runs/run09/run09_resource_map.jpg` |
-| 10 |  |  |  |  |  |  |  | `runs/run10/run10_resource_map.jpg` |
-| 11 |  |  |  |  |  |  |  | `runs/run11/run11_resource_map.jpg` |
-| 12 |  |  |  |  |  |  |  | `runs/run12/run12_resource_map.jpg` |
-| 13 |  |  |  |  |  |  |  | `runs/run13/run13_resource_map.jpg` |
-| 14 |  |  |  |  |  |  |  | `runs/run14/run14_resource_map.jpg` |
-| 15 |  |  |  |  |  |  |  | `runs/run15/run15_resource_map.jpg` |
-| 16 |  |  |  |  |  |  |  | `runs/run16/run16_resource_map.jpg` |
-| 17 |  |  |  |  |  |  |  | `runs/run17/run17_resource_map.jpg` |
-| 18 |  |  |  |  |  |  |  | `runs/run18/run18_resource_map.jpg` |
-| 19 |  |  |  |  |  |  |  | `runs/run19/run19_resource_map.jpg` |
-| 20 |  |  |  |  |  |  |  | `runs/run20/run20_resource_map.jpg` |
-| 21 |  |  |  |  |  |  |  | `runs/run21/run21_resource_map.jpg` |
