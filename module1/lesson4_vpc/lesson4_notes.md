@@ -21,10 +21,10 @@ Break it on purpose: change one subnet so it overlaps another. Paste the exact O
 -
 | Key | Type | Summary | Story points |
 |-----|------|---------|--------------|
-| SBS-1 | Epic | Create Network VPC- balerica-vpc (10.197.0.0/16) | 28 |
+| SBS-1 | Epic | Create Network VPC- balerica-vpc (10.197.0.0/16) | 0 |
 | SBS-2 | Story | [public] Create public tier | 5 |
-| SBS-3 | Story | [public] Create private tier 1 | 4 |
-| SBS-4 | Story | [public] Create private tier 1 | 4 |
+| SBS-3 | Story | [private1] Create private tier 1 | 4 |
+| SBS-4 | Story | [private2] Create private tier 1 | 4 |
 | SBS-18 | Task | [public] Create public route table-rt | 1 |
 | SBS-5 | Task | [public] Create subnet in us-east-1a | 1 |
 | SBS-6 | Task | [public] Create subnet in us-east-1b | 1 |
@@ -39,7 +39,7 @@ Break it on purpose: change one subnet so it overlaps another. Paste the exact O
 | SBS-16 | Task | [private2] Create subnet in us-east-1b | 1 |
 | SBS-17 | Task | [private2] Create subnet in us-east-1c | 1 |
 | SBS-21 | Task | CR: Build us-east-1 VPC 10.197.0.0./16 | 2 |
-| SBS-22 | Task | [shared] Create VPC - balerica-vpc - 10.197.0.0/16 | 28 |
+| SBS-22 | Task | [shared] Create VPC - balerica-vpc - 10.197.0.0/16 | 2 |
 | SBS-23 | Task |  |  |
 
 7.3
