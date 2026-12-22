@@ -21,11 +21,11 @@ Evidence
 | EC2 instance table (Section 5.4) | Above | Yes |
 | Notes: how I put each EC2 in a different subnet | [lesson4_notes.md](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/lesson4_notes.md) | No |
 | Cisco Binary Game | [binary_game_high_score.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/screenshots/binary_game_high_score.jpg) | Yes |
-| Subnetting practice (20 questions) | [subnetting_practice_StevenRoscoe.txt](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/subnetting_practice_Steven%20Roscoe.txt) | No |
+| Subnetting practice (20 questions) | [subnetting_practice_StevenRoscoe.txt](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4_vpc/subnetting_practice_Steven%20Roscoe.txt) | Yes |
 
 - **My binary game high score:** 11125
 
-- **Subnetting practice: how many I got right on the first try (out of 20), and the one that took me longest:** I got 17 questions right on the first try. I wasn't able to finish numbers 14, 18 and 20 because I still have issues calculating overlap and second octets.
+- **Subnetting practice: how many I got right on the first try (out of 20), and the one that took me longest:** I got 17 questions right on the first try. Number 20 gave me issues as I still have trouble calculating overlap and second octets, so I had to rely on AI to answer it.
 
 - **My VPC CIDR and region:** 10.197.0.0/16 in us-east-1
 
