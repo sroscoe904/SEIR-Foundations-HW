@@ -114,8 +114,7 @@ Work:
 
 
 Q14: Your VPC is 10.84.0.0/16. Which of these could be a subnet in it: a) 10.84.4.0/22, b) 10.84.6.0/23, c) 10.84.5.0/23, d) 10.85.0.0/24? For each one that can't, say why. Then: do any of the valid ones overlap each other?
-Answer:
-Work:
+Answer: 10.84.4.0/22 and 10.84.6.0/23 are valid and they also overlap. They both sit within the 10.84.4.0 – 10.84.7.255 range. The other two aren't valid. 10.84.5.0/23 requires the third octet to be a multiple of two, so that one doesn't work. 10.85.0.0/24 is out of the scope of the VPC.
 
 
 Q15: A team needs a subnet with at least 500 usable addresses in AWS. What is the smallest subnet (largest prefix number) that works? Show why one size smaller doesn't.
@@ -147,7 +146,16 @@ Answer:
 
 Q18: Design under constraints. Your VPC is 10.50.0.0/16. You need 3 public subnets with at least 200 usable addresses each, and 6 private subnets with at least 1,000 usable addresses each, spread across 3 AZs. Give a CIDR for all nine. None may overlap, and each must start on a valid boundary for its size. Explain how you chose the sizes and the starting addresses.
 Answer:
-Work:
+private 10.50.0.0/22
+private 10.50.4.0/22	
+private 10.50.8.0/22	
+private 10.50.12.0/22	
+private 10.50.16.0/22	
+private 10.50.20.0/22	
+public 10.50.24.0/24	
+public	10.50.25.0/24	
+public 10.50.26.0/24
+
 
 
 Q19: Which way does the packet go? A subnet's route table has three routes:
@@ -163,5 +171,7 @@ Answer:
 
 
 Q20: Don't collide with the office. Your company's on-premises network uses 10.0.0.0/12, and you're about to connect a new VPC to it over a VPN. Which of these VPC CIDRs are safe (no overlap): a) 10.20.0.0/16, b) 10.8.0.0/16, c) 10.15.0.0/16, d) 10.16.0.0/12? Prove every answer in binary, using the second octet.
-Answer:
+Answer: 10.20.0.0/16 and 10.16.0.0/12 are safe. 
 Work:
+10.20.0.0/16 - The first 4 bits are 0001, which does not match the on-premises prefix of 0000.
+10.16.0.0/12 - A /12 locks the first 4 bits to 0001, covering 0001 0000 (16) through 0001 1111 (31). Because every address in this block starts its second octet with 0001, it sits cleanly adjacent to 10.0.0.0/12 without overlapping a single IP.
