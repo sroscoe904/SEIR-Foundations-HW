@@ -24,7 +24,7 @@ Break it on purpose: change one subnet so it overlaps another. Paste the exact O
 | SBS-1 | Epic | Create Network VPC- balerica-vpc (10.197.0.0/16) | 0 |
 | SBS-2 | Story | [public] Create public tier | 5 |
 | SBS-3 | Story | [private1] Create private tier 1 | 4 |
-| SBS-4 | Story | [private2] Create private tier 1 | 4 |
+| SBS-4 | Story | [private2] Create private tier 2 | 4 |
 | SBS-18 | Task | [public] Create public route table-rt | 1 |
 | SBS-5 | Task | [public] Create subnet in us-east-1a | 1 |
 | SBS-6 | Task | [public] Create subnet in us-east-1b | 1 |
