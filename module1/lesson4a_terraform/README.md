@@ -1,19 +1,16 @@
+# Lesson 4a Notes  
+
 7.4 - Class VPC
 -
 | Date (local) | Time zone | Region | VPC ID | CIDR | Terraform version | AWS provider version | `apply` result | Screenshots |
 |--------------|-----------|--------|--------|------|-------------------|----------------------|----------------|-------------|
-| 2026-12-12 | America/Chicago | eu-west-1 | vpc-037731c1150cfdaee | 10.32.0.0/16 | 1.17.3 | 3.76.1 | Apply complete! Resources: 1 added | [screenshots/tf_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_apply.jpg), [screenshots/tf_vpc_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg) |
-
-
+| 2026-12-12 | America/Chicago | eu-west-1 | vpc-037731c1150cfdaee | 10.32.0.0/16 | 1.17.3 | 3.76.1 | Apply complete! Resources: 1 added | [screenshots/tf_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_apply.jpg), [screenshots/tf_vpc_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg) |  
 
 8.6 - Class 5 Lab
 -
 | Date (local) | Time zone | Bucket name (account number blurred) | State key | VPC ID | NAT gateway ID | Resources added (8.4) | Resources destroyed (8.5) | Screenshots |
 |--------------|-----------|--------------------------------------|-----------|--------|----------------|-----------------------|---------------------------|-------------|
-| 2026-12-12 | America/Chicago | seir-tfstate-XXXXXXXXXXXX-tfroscoe0713 | class5/terraform.tfstate | vpc-037731c1150cfdaee | nat-08df85e3e686d67be | 17 | 18 | [tf_bootstrap.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg), [tf_migrate.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_migrate.jpg), [tf_network_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_apply.jpg), [tf_network_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_console.jpg), [tf_destroy.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_destroy.jpg) |
-
-
-
+| 2026-12-12 | America/Chicago | seir-tfstate-XXXXXXXXXXXX-tfroscoe0713 | class5/terraform.tfstate | vpc-037731c1150cfdaee | nat-08df85e3e686d67be | 17 | 18 | [tf_bootstrap.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg), [tf_migrate.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_migrate.jpg), [tf_network_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_apply.jpg), [tf_network_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_network_console.jpg), [tf_destroy.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_destroy.jpg) |  
 
 10.5 - 21 runs:
 -
@@ -33,13 +30,13 @@
 | 12 | 2026-12-20 | aws_vpc.run12 | run12 | 10.208.0.0/16 | tfplan-1797785518.txt | 18 to add | Yes - 18 destroyed | [runs/run12/run12_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run12/run12_resource_map.jpg) |
 | 13 | 2026-12-20 | aws_vpc.run13 | run13 | 10.209.0.0/16 | tfplan-1797785878.txt | 18 to add | Yes - 18 destroyed | [runs/run13/run13_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run13/run13_resource_map.jpg) |
 | 14 | 2026-12-20 | aws_vpc.run14 | run14 | 10.210.0.0/16 | tfplan-1797786442.txt | 18 to add | Yes - 18 destroyed | [runs/run14/run14_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run14/run14_resource_map.jpg) |
-| 15 | 2026-12-21 | aws_vpc.run15 | run15 | 10.211.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run15/run15_resource_map.jpg` |
-| 16 | 2026-12-21 | aws_vpc.run16 | run16 | 10.212.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run16/run16_resource_map.jpg` |
-| 17 | 2026-12-21 | aws_vpc.run17 | run17 | 10.213.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run17/run17_resource_map.jpg` |
-| 18 | 2026-12-21 | aws_vpc.run18 | run18 | 10.214.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run18/run18_resource_map.jpg` |
-| 19 | 2026-12-21 | aws_vpc.run19 | run19 | 10.215.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run19/run19_resource_map.jpg` |
-| 20 | 2026-12-21 | aws_vpc.run20 | run20 | 10.216.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run20/run20_resource_map.jpg` |
-| 21 | 2026-12-21 | aws_vpc.run21 | run21 | 10.217.0.0/16 |  | 18 to add | Yes - 18 destroyed | `runs/run21/run21_resource_map.jpg` |
+| 15 | 2026-12-21 | aws_vpc.run15 | run15 | 10.211.0.0/16 | tfplan-1797898791.txt | 18 to add | Yes - 18 destroyed | [runs/run15/run15_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run15/run15_resource_map.jpg) |
+| 16 | 2026-12-21 | aws_vpc.run16 | run16 | 10.212.0.0/16 | tfplan-1797899503.txt | 18 to add | Yes - 18 destroyed | [runs/run16/run16_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run16/run16_resource_map.jpg) |
+| 17 | 2026-12-21 | aws_vpc.run17 | run17 | 10.213.0.0/16 | tfplan-1797900008.txt | 18 to add | Yes - 18 destroyed | [runs/run17/run17_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run17/run17_resource_map.jpg) |
+| 18 | 2026-12-21 | aws_vpc.run18 | run18 | 10.214.0.0/16 | tfplan-1797900422.txt | 18 to add | Yes - 18 destroyed | [runs/run18/run18_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run18/run18_resource_map.jpg) |
+| 19 | 2026-12-21 | aws_vpc.run19 | run19 | 10.215.0.0/16 | tfplan-1797900863.txt | 18 to add | Yes - 18 destroyed | [runs/run19/run19_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run19/run19_resource_map.jpg) |
+| 20 | 2026-12-21 | aws_vpc.run20 | run20 | 10.216.0.0/16 | tfplan-1797901518.txt | 18 to add | Yes - 18 destroyed | [runs/run20/run20_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run20/run20_resource_map.jpg) |
+| 21 | 2026-12-21 | aws_vpc.run21 | run21 | 10.217.0.0/16 | tfplan-1797901943.txt | 18 to add | Yes - 18 destroyed | [runs/run21/run21_resource_map.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/runs/run21/run21_resource_map.jpg) |
 
 
 
@@ -51,7 +48,7 @@ Master Evidence Table
 | Maarek SAA — Section 13 (Advanced Amazon S3) quiz completed | [screenshots/Maarek_Section13_quiz.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Maarek_Section13_quiz.jpg) | Yes |
 | Udemy — Terraform certification course, Sections 3–4 | [screenshots/Udemy_TFCert_Sections3-4.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Udemy_TFCert_Sections3-4.jpg) | Yes |
 | Udemy — AWS Terraform course, Section 2 (videos 10–16) and Section 3 | [screenshots/Udemy_AWSTF_Sections2-3.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Udemy_AWSTF_Sections2-3.jpg) | Yes |
-| Week 7 — everything, including BAM_7.1–7.7 | `../lesson4_vpc/` (every file in Section 3) | No |
+| Week 7 — everything, including BAM_7.1–7.7 | [../lesson4_vpc/](https://github.com/sroscoe904/SEIR-Foundations-HW/tree/main/module1/lesson4_vpc) (every file in Section 3) | No |
 | Terraform prerequisite check — every check passing | [screenshots/tf_prereq_check.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_prereq_check.jpg) | Yes |
 | Terraform build — apply, state list, state show | [screenshots/tf_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_apply.jpg) | Yes |
 | VPC `app1` in the console, `eu-west-1` | [screenshots/tf_vpc_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg) | Yes |
@@ -75,7 +72,7 @@ Additional Questions
 -
 **Link to my Week 7 folder on GitHub (if Week 7 was already submitted):** [Week 7](https://github.com/sroscoe904/SEIR-Foundations-HW/tree/main/module1/lesson4_vpc)  
 
-**Week 7 and Week 8 items I finished this week (list them — be honest; late is fine, missing is not):** All of week 8, along with subnetting questions and week 7 BAM were completed this week. 
+**Week 7 and Week 8 items I finished this week (list them — be honest; late is fine, missing is not):** All of week 8, along with subnetting questions and week 7 BAM (except 7.6) were completed this week. 
 
 **My change control ticket key (BAM_9.4, extra credit):** Did not do. 
 
