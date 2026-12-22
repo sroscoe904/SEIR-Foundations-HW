@@ -25,7 +25,7 @@ Evidence
 
 - **My binary game high score:** 11125
 
-- **Subnetting practice: how many I got right on the first try (out of 20), and the one that took me longest:** I got '' questions right on the first try. Number 20 took me the longest since I have issues calculating the second octet.
+- **Subnetting practice: how many I got right on the first try (out of 20), and the one that took me longest:** I got 17 questions right on the first try. I wasn't able to finish numbers 14, 18 and 20 because I still have issues calculating overlap and second octets.
 
 - **My VPC CIDR and region:** 10.197.0.0/16 in us-east-1
 
