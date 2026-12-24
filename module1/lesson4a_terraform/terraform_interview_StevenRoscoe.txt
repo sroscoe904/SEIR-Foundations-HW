@@ -1,0 +1,66 @@
+TERRAFORM INTERVIEW QUIZ — Steven Roscoe
+Spotter: Taron Warrior
+Teammates I worked with this week: Darian George, Rosmound Bailey, Matt Black, Jason Nealy
+
+Q1: What is infrastructure as code, and what problem does Terraform solve that clicking in the AWS console doesn't?
+Answer: IaC is a way to provision and manage infrastructure using code and configuration files without clicking around in the console. Terraform solves the problem of human error, so someone making a mistake in the console when trying to set up hardware. It's also a declarative language, so instead of having to write code out in order for it to run properly, you just type up all code and it decides what needs to run. It can manage the dependencies accordingly.
+Worked with: Rosmound Bailey, Darian George
+Sources: https://www.hashicorp.com/en/resources/what-is-infrastructure-as-code, https://developer.hashicorp.com/terraform/intro
+
+Q2: Walk me through IPAD: what do terraform init, plan, apply, and destroy each do? Which of them change real infrastructure?
+Answer: Terraform init gets your workspace ready to run Terraform, initializing the directory you'll be working in. It downloads and installs the plugins needed to interact with the cloud platform's APIs, along with setting the provider version that will be used in the directory. Terraform plan displays a dry run of what Terraform will create, change, or destroy based on the code in the files written. Terraform apply then runs this plan and your configuration is either added to or changed. Terraform destroy deletes any infrastructure that was configured from the code in the files. Terraform apply and destroy actually change the infrastructure.
+Worked with: Rosmound Bailey, Darian George
+Sources: https://developer.hashicorp.com/terraform/cli/commands/init, https://developer.hashicorp.com/terraform/cli/commands/plan, https://developer.hashicorp.com/terraform/cli/commands/apply, https://developer.hashicorp.com/terraform/cli/commands/destroy
+
+Q3: What is a provider? Where is it configured in the class 5 files, and what does version = "~> 3.0" mean?
+Answer: A provider is the cloud platform plugins Terraform interacts with when it comes to provisioning and managing infrastructure. In the class 5 files, it's configured in the 0-Auth.tf file. Version = "~> 3.0" means that the latest version of version 3 for the provider will be used for the configuration.
+Worked with: Rosmound Bailey, Darian George
+Sources: https://developer.hashicorp.com/terraform/language/providers
+
+Q4: What is Terraform state? What's in it, and why must it never go in a public Git repo?
+Answer: Terraform state keeps a record of what was built in the configuration. It has the entire history of your infrastructure and can be detrimental if corrupted. It hold sensitive information that can be damaging if obtained by malicious actors.
+Worked with: Ros Bailey, Darian George
+Sources: https://discuss.hashicorp.com/t/remote-state-file-accidental-deletion/22676
+Doc link: https://developer.hashicorp.com/terraform/language/state
+
+Q5: Why move state to a remote backend like S3? What do bucket versioning and use_lockfile each protect you from?
+Answer: Moving state to a remote S3 backend allows a centralized workspace for you or a team to work in. Bucket versioning gives a restore point for your state file, while use_lockfile prevents multiple runs at the same time.
+Worked with: Ros Bailey, Darian George
+Sources: https://medium.com/@ankithabg4/terraform-state-locking-with-use-lockfile-attribute-95fbdec62b00
+Doc link: https://developer.hashicorp.com/terraform/language/backend/s3
+
+Q6: You rename aws_vpc.app1 to aws_vpc.run01 and run terraform plan. What does the plan show, and why? How could you rename it without destroying anything?
+Answer: The plan would show one resource to change because when you rename a resource, it changes it's identity, basically destroying then recreating it. To rename a resource without destroying it, you would use the moved block. 
+Worked with: Darian George and Ros Bailey
+Doc link: https://developer.hashicorp.com/terraform/language/modules/develop/refactoring
+
+Q7: How does Terraform know to create the VPC before the subnets? Why does 4-NAT.tf still need depends_on?
+Answer: Terraform is declarative, so it's smart enough to create the resources and dependencies in the order needed. 4-NAT.tf still needs the depends_on flag because it relies on the internet gateway to reach the internet for the private resources that rely on it.
+Worked with: Darian George and Ros Bailey
+Doc link: https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on
+
+Q8: What's the difference between terraform plan + terraform apply, and terraform plan -out=FILE + terraform apply FILE? Why does change control (BAM_9.4) depend on the second way?
+Answer: Terraform plan + apply gives you a layout of the configuration and runs it. Terraform plan -out=FILE + terraform apply FILE saves the file as whatever you name it then runs that specific file. Change control depends on the second way because it provides documentation for the configuration.
+Worked with: Darian George, Ros Bailey, Jason Nealy
+Doc link: https://developer.hashicorp.com/terraform/cli/commands/plan, https://developer.hashicorp.com/terraform/tutorials/automation/automate-terraform?utm_source=WEBSITE&utm_medium=WEB_IO&utm_offer=ARTICLE_PAGE&utm_content=DOCS
+
+Q9: A teammate changes a route table in the console. What will your next terraform plan show? What is that called, and how should the team handle it?
+Answer: The next plan will show an update to revert the change back to the Terraform configuration in the code. This is called drift, and can be handled by either running a terraform apply to overwrite the edit and restore your configuration to the previous code, or update the .tf file to match the change and run a terraform plan to check and make sure there will be no changes.
+Worked with: Ros Bailey, Darian George, Jason Nealy
+Doc link: https://www.hashicorp.com/en/blog/detecting-and-managing-drift-with-terraform
+
+Q10: Design: you need the same network for dev, staging, and prod — without copy-pasting files three times. How would you structure it? Compare at least two approaches and their trade-offs.
+Answer: In terms of structuring the environment, one approach would be to create modules and add variables for code re-use across multiple environments. The trade-off is managing multiple state files and deploying each environment separately. The second approach is Terraform workspaces, having all .tf files in a single root module. The trade-off is accidentally selecting the wrong workspace when deleting or adding a resource to the configuration. 
+Worked with: Ros Bailey, Darian George, Jason Nealy
+Doc link: https://developer.hashicorp.com/terraform/language/modules, https://developer.hashicorp.com/terraform/language/values/variables
+
+Q11: Resilience vs. cost: the class network has one NAT gateway, in eu-west-1a. What happens to the private subnets in 1b and 1c if 1a fails? How would you change the Terraform to fix it, what would the plan show, and what would it cost?
+Answer: Both 1b and 1c would lose internet access, but can still communicate within the VPC. In Terraform, this can be fixed by adding a NAT Gateway to each AZ, but the cost would triple.
+Worked with: Ros Bailey, Darian George, Jason Nealy
+Doc link: https://docs.aws.amazon.com/wellarchitected/latest/framework/rel10-bp01.html, https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateways-regional.html
+
+Q12: Incident: terraform apply fails halfway — the NAT gateway was created, but the route tables weren't. What state is your infrastructure in? What do you do next, and what must you never do?
+Answer: The infrastructure is partially built and unlocks the state file after the error. Check the error message, fix the root cause, then re-run terraform plan again to see what needs to be built. Afterwards, run terraform apply to create the rest of the resources. Never try and delete the state file to start fresh.
+Worked with: Ros Bailey, Darian George, Jason Nealy
+Sources: https://encore.dev/articles/terraform-apply-fails
+Doc link: https://developer.hashicorp.com/terraform/cli/commands/apply
