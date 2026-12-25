@@ -48,7 +48,7 @@ Master Evidence Table
 | Maarek SAA — Section 13 (Advanced Amazon S3) quiz completed | [screenshots/Maarek_Section13_quiz.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Maarek_Section13_quiz.jpg) | Yes |
 | Udemy — Terraform certification course, Sections 3–4 | [screenshots/Udemy_TFCert_Sections3-4.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Udemy_TFCert_Sections3-4.jpg) | Yes |
 | Udemy — AWS Terraform course, Section 2 (videos 10–16) and Section 3 | [screenshots/Udemy_AWSTF_Sections2-3.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/Udemy_AWSTF_Sections2-3.jpg) | Yes |
-| Week 7 — everything, including BAM_7.1–7.7 | [../lesson4_vpc/](https://github.com/sroscoe904/SEIR-Foundations-HW/tree/main/module1/lesson4_vpc) (every file in Section 3) | No |
+| Week 7 — everything, including BAM_7.1–7.7 | [../lesson4_vpc/](https://github.com/sroscoe904/SEIR-Foundations-HW/tree/main/module1/lesson4_vpc) (every file in Section 3) | Yes |
 | Terraform prerequisite check — every check passing | [screenshots/tf_prereq_check.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_prereq_check.jpg) | Yes |
 | Terraform build — apply, state list, state show | [screenshots/tf_apply.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_apply.jpg) | Yes |
 | VPC `app1` in the console, `eu-west-1` | [screenshots/tf_vpc_console.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_vpc_console.jpg) | Yes |
@@ -60,10 +60,10 @@ Master Evidence Table
 | Class 5 lab — network destroyed with a reviewed plan | [screenshots/tf_destroy.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/tf_destroy.jpg) | Yes |
 | Class 5 lab evidence table (Section 8.6) | in this README | Yes |
 | Notes: Remote state and the network | `lesson4a_notes.md` | No |
-| 21 deployments — resource map + plan text for each run | [runs/run01/` … `runs/run21/](https://github.com/sroscoe904/SEIR-Foundations-HW/tree/main/module1/lesson4a_terraform/runs) | No |
-| 21 deployments evidence table (Section 10.5) | in this README | No |
+| 21 deployments — resource map + plan text for each run | [runs/run01/` … `runs/run21/](https://github.com/sroscoe904/SEIR-Foundations-HW/tree/main/module1/lesson4a_terraform/runs) | Yes |
+| 21 deployments evidence table (Section 10.5) | in this README | Yes |
 | Notes: 21 runs | `lesson4a_notes.md` | No |
-| Terraform interview quiz (12 questions, collaborative — names and sources on every answer) | `terraform_interview_YourNameHere.txt` | No |
+| Terraform interview quiz (12 questions, collaborative — names and sources on every answer) | [terraform_interview_YourNameHere.txt](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/terraform_interview_StevenRoscoe.txt) | Yes |
 | **BAM_8.1** — my own VPC built, checked, and destroyed | [screenshots/BAM_8.1.jpg](https://github.com/sroscoe904/SEIR-Foundations-HW/blob/main/module1/lesson4a_terraform/screenshots/BAM_8.1.jpg) | Yes |
 | Notes: My own VPC (BAM_8.1) | `lesson4a_notes.md` | No |
 
