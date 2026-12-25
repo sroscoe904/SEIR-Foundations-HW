@@ -75,8 +75,8 @@ AWS Usable Addresses = 251
 
 7.6 - In Progress
 -
-- Open one subnet task the script created. If you did BAM_7.2, compare it to the one you typed. Which is more accurate, and why?
-- The script doesn't know your **AZs** or **story points**. Where in the code would you add AZs? (Name the function.)
+- Open one subnet task the script created. If you did BAM_7.2, compare it to the one you typed. Which is more accurate, and why? I would say they're both spot on. The one that was created via the script shows the exact same information as mine. Only thing different was it had the usable range for the subnet as well. 
+- The script doesn't know your **AZs** or **story points**. Where in the code would you add AZs? (Name the function.) You would ass AZs in the "def build_items" function as it holds the arguments for the vpc, subnet mask and subnets. 
 - Why does the script save `vpc-jira-import.json` **after every ticket**, not once at the end?
 
 7.7
